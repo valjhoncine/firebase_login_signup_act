@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "352873686386",
+    "project_id": "fir-login-signup-act",
+    "storage_bucket": "fir-login-signup-act.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:352873686386:android:2616c423b806f0581fa9eb",
+        "android_client_info": {
+          "package_name": "com.example.firebase_login_signup_act"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE8dqWbopaHlCZdI8x-DbqQV-3xt3-Zok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
